@@ -1,0 +1,52 @@
+{
+  "specification": "tt/1.0-wd01",
+  "id": "grid",
+  "revision": "1",
+  "scheme": "tt:regular-grid:1",
+  "axes": [
+    {
+      "name": "y",
+      "unit": "1",
+      "group": 0,
+      "baseTiles": 1,
+      "sampling": {
+        "kind": "linear",
+        "min": 0,
+        "max": 1
+      }
+    },
+    {
+      "name": "x",
+      "unit": "1",
+      "group": 0,
+      "baseTiles": 1,
+      "sampling": {
+        "kind": "linear",
+        "min": 0,
+        "max": 1
+      }
+    }
+  ],
+  "maxLevels": [
+    0
+  ],
+  "tileShape": [
+    2,
+    2
+  ],
+  "halo": [
+    0,
+    0
+  ],
+  "fields": [
+    {
+      "id": 1,
+      "name": "sample",
+      "unit": "1",
+      "dataType": 1,
+      "valueShape": []
+    }
+  ],
+  "coverage": "dense",
+  "compression": "none"
+}

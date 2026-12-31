@@ -1,0 +1,77 @@
+{
+  "specification": "tt/1.0-wd01",
+  "id": "ocean",
+  "revision": "1",
+  "scheme": "tt:cube-stratified:1",
+  "axes": [
+    {
+      "name": "z",
+      "unit": "m",
+      "group": 1,
+      "baseTiles": 1,
+      "sampling": {
+        "kind": "power",
+        "min": 0,
+        "max": 200,
+        "exponent": 2
+      }
+    },
+    {
+      "name": "y",
+      "unit": "1",
+      "group": 0,
+      "baseTiles": 1,
+      "sampling": {
+        "kind": "linear",
+        "min": 0,
+        "max": 1
+      }
+    },
+    {
+      "name": "x",
+      "unit": "1",
+      "group": 0,
+      "baseTiles": 1,
+      "sampling": {
+        "kind": "linear",
+        "min": 0,
+        "max": 1
+      }
+    }
+  ],
+  "maxLevels": [
+    3,
+    2
+  ],
+  "tileShape": [
+    4,
+    64,
+    64
+  ],
+  "halo": [
+    0,
+    0,
+    0
+  ],
+  "fields": [
+    {
+      "id": 1,
+      "name": "velocity",
+      "unit": "m/s",
+      "dataType": 1,
+      "valueShape": [
+        3
+      ]
+    }
+  ],
+  "coverage": "sparse",
+  "compression": "none",
+  "extensions": {
+    "https://example.org/tt/metadata": {
+      "body": "Earth",
+      "sphereRadiusMeters": 6371000,
+      "depthPositive": "down",
+      "frame": "body-fixed XYZ"
+    }
+  }
+}

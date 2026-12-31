@@ -1,0 +1,22 @@
+syntax = "proto3";
+package tensortiles.v1;
+
+import "onnx/onnx.proto";
+
+message TensorTile {
+  uint32 version = 1;
+  TileAddress address = 2;
+  repeated TensorField fields = 3;
+}
+
+message TileAddress {
+  uint32 root = 1;
+  repeated uint32 levels = 2;
+  repeated uint64 indices = 3;
+}
+
+message TensorField {
+  uint32 id = 1;
+  onnx.TensorProto data = 2;
+  onnx.TensorProto mask = 3;
+}
