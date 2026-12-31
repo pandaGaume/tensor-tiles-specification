@@ -6,7 +6,22 @@ A Tensor Tile carries one block of samples. A reader gets the grid and field def
 
 ## Where Tensor Tiles fits
 
-The [OGC 2D Tile Matrix Set](https://www.ogc.org/standards/tms/) defines how to address map tiles at different scales. [3D Tiles 1.0 and 1.1](https://www.ogc.org/standards/3dtiles/) organize 3D content such as buildings and point clouds into spatial hierarchies for streaming and rendering. The [3D Tiles 2.0 draft](https://github.com/CesiumGS/3d-tiles/tree/main/next/2.0) extends that model to voxels and time-varying data. Tensor Tiles complements these approaches by letting applications partition a numerical field along any of its independent axes, including axes that have no geographic coordinates. For example, a renderer can stream a mountain range with 3D Tiles and use Tensor Tiles to fetch just the portion of an atmospheric radiance table it needs for the current altitude, sun angle, and viewing direction.
+The [OGC 2D Tile Matrix Set](https://www.ogc.org/standards/tms/) defines how to address map tiles at different scales. [3D Tiles 1.0 and 1.1](https://www.ogc.org/standards/3dtiles/) organize content such as buildings and point clouds into spatial hierarchies. [3D Tiles 2.0](https://github.com/CesiumGS/3d-tiles/tree/main/next/2.0) adds dense and sparse voxels and time-varying content.
+
+### What does the client need to fetch?
+
+Both 3D Tiles 2.0 and Tensor Tiles can carry ocean temperature and currents. The choice depends on how the client selects the data.
+
+| Task | 3D Tiles 2.0 | Tensor Tiles 1.0 working draft |
+| --- | --- | --- |
+| Explore a coastal scene | A viewer can stream the seabed mesh and a voxel field in the same scene. | A solver can read temperature and velocity as typed arrays. A separate scene layer supplies the mesh. |
+| Resolve a shallow temperature gradient | The viewer selects finer spatial tiles where the producer supplied more detail. | The stratified cube lets the client request finer depth intervals while keeping the same horizontal tile. |
+| Step through a forecast | Time-varying content can track the scene clock. | A regular grid can include time as an axis. The cube schemes use an external catalog of time slices. |
+| Look up underwater radiance by depth, viewing angle, and wavelength | A scene can carry computed results. An application needs its own convention to address the lookup table by optical parameters. | Each parameter can be a grid axis. The client can request a block of wavelengths without changing the spatial level of detail. |
+
+For example, a viewer can keep the same coastal scene in memory as the sun moves. A lighting solver can then fetch the next block of solar angles from a Tensor Tiles lookup table. The application connects the two datasets.
+
+**Standards status (December 31, 2026).** Cesium [reported an OGC ratification vote in November](https://cesium.com/blog/2026/11/16/cesium-at-iitsec-2026/) and [announced optional 2.0 output in Cesium ion in December](https://cesium.com/blog/2026/12/04/cesium-releases-in-december-2026/). The [OGC catalog](https://www.ogc.org/standards/3dtiles/) lists 1.1 as the latest published edition. The comparison describes the 2.0 proposal. Support varies by client.
 
 ## Read the draft
 
