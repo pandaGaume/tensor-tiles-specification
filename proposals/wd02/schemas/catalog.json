@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "revision", "descriptor", "bindings"],
+  "properties": {
+    "id": {"$ref": "#/$defs/text"},
+    "revision": {"$ref": "#/$defs/text"},
+    "descriptor": {"$ref": "#/$defs/text", "format": "uri-reference"},
+    "bindings": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/binding"}}
+  },
+  "$defs": {
+    "text": {"type": "string", "minLength": 1},
+    "binding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "kind", "uri"],
+      "properties": {
+        "name": {"$ref": "#/$defs/text"},
+        "kind": {"enum": ["tt-native-1", "zarr-v3", "tiledb-dense"]},
+        "uri": {"$ref": "#/$defs/text"},
+        "compression": {"enum": ["none", "zstd"]},
+        "validity": {"enum": ["all-valid", "mask"]}
+      },
+      "if": {"properties": {"kind": {"const": "tt-native-1"}}},
+      "then": {"required": ["compression"], "properties": {"validity": false}},
+      "else": {"required": ["validity"], "properties": {"compression": false}}
+    }
+  }
+}

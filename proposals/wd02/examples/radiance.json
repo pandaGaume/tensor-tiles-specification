@@ -1,0 +1,99 @@
+{
+  "specification": "tt/1.0-wd02-proposal",
+  "id": "radiance",
+  "revision": "2",
+  "scheme": "tt:regular-grid:1",
+  "axes": [
+    {
+      "name": "height",
+      "unit": "m",
+      "group": 0,
+      "baseTiles": 1,
+      "sampling": {
+        "kind": "linear",
+        "min": 0,
+        "max": 20000
+      }
+    },
+    {
+      "name": "muStar",
+      "unit": "1",
+      "group": 1,
+      "baseTiles": 1,
+      "sampling": {
+        "kind": "linear",
+        "min": -1,
+        "max": 1
+      }
+    },
+    {
+      "name": "muView",
+      "unit": "1",
+      "group": 1,
+      "baseTiles": 1,
+      "sampling": {
+        "kind": "linear",
+        "min": -1,
+        "max": 1
+      }
+    }
+  ],
+  "maxLevels": [
+    1,
+    2
+  ],
+  "tileShape": [
+    8,
+    16,
+    16
+  ],
+  "halo": [
+    0,
+    0,
+    0
+  ],
+  "fields": [
+    {
+      "id": 1,
+      "name": "spectral_radiance",
+      "unit": "W m-2 sr-1 nm-1",
+      "dataType": 1,
+      "valueShape": [
+        3
+      ]
+    }
+  ],
+  "coverage": "dense",
+  "extensions": {
+    "https://example.org/tt/metadata": {
+      "vacuumWavelengthNm": [
+        450,
+        550,
+        650
+      ],
+      "relativeAzimuthRad": 0,
+      "heightReference": "model surface"
+    }
+  },
+  "availableLevels": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      2
+    ]
+  ],
+  "profiles": [
+    "tt:profile:rt-radiance-slice:0.1"
+  ]
+}

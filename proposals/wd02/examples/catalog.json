@@ -1,0 +1,10 @@
+{
+  "descriptor": "radiance.json",
+  "id": "radiance",
+  "revision": "2",
+  "bindings": [
+    {"name": "wire", "kind": "tt-native-1", "uri": "native/{root}/{levels}/{indices}.ttile", "compression": "none"},
+    {"name": "archive", "kind": "zarr-v3", "uri": "zarr/{root}/{levels}/f{field}", "validity": "all-valid"},
+    {"name": "database", "kind": "tiledb-dense", "uri": "tiledb/{root}/{levels}", "validity": "all-valid"}
+  ]
+}

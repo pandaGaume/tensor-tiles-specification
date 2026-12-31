@@ -4,6 +4,10 @@ Working draft 01 · December 31, 2026 · US English
 
 A Tensor Tile carries one block of samples. A reader gets the grid and field definitions from a JSON descriptor, locates the block by its address, and reads each field as an ONNX TensorProto inside a Protocol Buffers message.
 
+## WD02 proposal for review
+
+[Review the proposed model and delivery bindings](proposals/wd02/README.md). A producer can list the resolutions it publishes and describe how to read the same samples through native TT messages, Zarr v3 or TileDB. The [worked example](proposals/wd02/bindings.md#worked-crosswalk) follows one atmospheric query across all three. These are proposed mappings. WD01 remains the reference for existing consumers and DOTV_tensor_tiles 0.1.
+
 ## Where Tensor Tiles fits
 
 The [OGC 2D Tile Matrix Set](https://www.ogc.org/standards/tms/) defines how to address map tiles at different scales. [3D Tiles 1.0 and 1.1](https://www.ogc.org/standards/3dtiles/) organize content such as buildings and point clouds into spatial hierarchies. [3D Tiles 2.0](https://github.com/CesiumGS/3d-tiles/tree/main/next/2.0) adds dense and sparse voxels and time-varying content.
@@ -24,7 +28,7 @@ A viewer can display the seabed even if the current forecast is unavailable. The
 
 [DOTV_tensor_tiles 0.1](extensions/DOTV_tensor_tiles/README.md) is a separate experimental vendor extension. It uses the [Tensor Tiles core](specification/core.md) without adding a glTF dependency to it. Its [node schema](extensions/DOTV_tensor_tiles/schema/node.DOTV_tensor_tiles.schema.json) and [sample glTF asset](extensions/DOTV_tensor_tiles/examples/Triangle.gltf) accompany the extension. [Annex C](annexes/C-3d-tiles.md) covers the common field link and coordinate mapping.
 
-## Read the draft
+## Read WD01
 
 | Document | Scope | Status |
 | --- | --- | --- |
