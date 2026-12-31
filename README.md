@@ -23,11 +23,11 @@ For example, a viewer can keep the same coastal scene in memory as the sun moves
 
 **Standards status (December 31, 2026).** Cesium [reported an OGC ratification vote in November](https://cesium.com/blog/2026/11/16/cesium-at-iitsec-2026/) and [announced optional 2.0 output in Cesium ion in December](https://cesium.com/blog/2026/12/04/cesium-releases-in-december-2026/). The [OGC catalog](https://www.ogc.org/standards/3dtiles/) lists 1.1 as the latest published edition. The comparison describes the 2.0 proposal. Support varies by client.
 
-## Linking a scene to a field
+## Optional glTF extension
 
 A viewer can display the seabed even if the current forecast is unavailable. The application can supply a [field link](examples/bindings/ocean-link.json) separately or attach it to a 1.x tile or a 2.0 glTF node through `extras`. The host adapter reads scene metadata. The Tensor Tiles provider reads the numerical field. Neither the binary format nor the descriptor changes.
 
-[Annex C](annexes/C-3d-tiles.md) describes the runtime interface, a worked depth query and an optional glTF extension proposal. The experimental extension `DOTV_tensor_tiles` uses DotVision's [registered glTF vendor prefix](https://github.com/KhronosGroup/glTF/blob/main/extensions/Prefixes.md).
+[DOTV_tensor_tiles 0.1](extensions/DOTV_tensor_tiles/README.md) is a separate experimental vendor extension. It uses the [Tensor Tiles core](specification/core.md) without adding a glTF dependency to it. Its [node schema](extensions/DOTV_tensor_tiles/schema/node.DOTV_tensor_tiles.schema.json) and [sample glTF asset](extensions/DOTV_tensor_tiles/examples/Triangle.gltf) accompany the extension. [Annex C](annexes/C-3d-tiles.md) covers the common field link and coordinate mapping.
 
 ## Read the draft
 
@@ -37,7 +37,7 @@ A viewer can display the seabed even if the current forecast is unavailable. The
 | [Tiling schemes](specification/schemes.md) | Regular grids, equiangular cube and stratified cube | Normative for the selected scheme |
 | [Annex A](annexes/A-tests.md) | Abstract test suite | Normative |
 | [Annex B](annexes/B-families.md) | Application families and proposed profiles | Informative |
-| [Annex C](annexes/C-3d-tiles.md) | 3D Tiles interoperability and candidate glTF extension | Informative |
+| [Annex C](annexes/C-3d-tiles.md) | General scene interoperability and spatial mapping | Informative |
 | [Scene binding schema](schemas/scene-binding.schema.json) | Optional link payload 0.1 | Experimental |
 | [Protocol Buffers schema](schemas/tensor-tile.proto) | Wire types and field numbers | Normative |
 | [Examples](examples/) | Descriptors and a binary test vector in hexadecimal | Informative |
@@ -49,5 +49,7 @@ The draft follows the modular structure of OGC standards. It is an independent p
 Run `python3 tests/check.py` from the repository root with Python 3.9 or later. The script uses the standard library. It checks selected cases from Annex A. A full conformance assessment also requires the remaining tests.
 
 Run `python3 tests/bindings.py` for the optional scene binding checks. Schema tests use the Python `jsonschema` package (4.18 or later). The remaining checks use the standard library.
+
+Run `python3 extensions/DOTV_tensor_tiles/tests/check_extension.py` for the separate extension fixtures with jsonschema 4.18 or later.
 
 The [license](LICENSE) applies to this repository. Implementers supply the ONNX schema separately.

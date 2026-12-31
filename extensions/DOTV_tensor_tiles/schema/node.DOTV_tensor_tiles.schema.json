@@ -1,0 +1,6 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DOTV_tensor_tiles 0.1 node extension",
+  "description": "Optional Tensor Tiles field links owned by one glTF node.",
+  "$ref": "../../../schemas/scene-binding.schema.json"
+}

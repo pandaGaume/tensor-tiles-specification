@@ -1,0 +1,34 @@
+{
+  "extensionsUsed": [
+    "3DTILES_tileset",
+    "DOTV_tensor_tiles"
+  ],
+  "extensionsRequired": [
+    "3DTILES_tileset"
+  ],
+  "nodes": [
+    {
+      "extensions": {
+        "3DTILES_tileset": {
+          "geometricError": 0
+        },
+        "DOTV_tensor_tiles": {
+          "bindingVersion": "0.1",
+          "links": [
+            {
+              "descriptor": "../../../examples/ocean.json",
+              "id": "ocean",
+              "revision": "1",
+              "fieldIds": [
+                1
+              ]
+            }
+          ]
+        }
+      },
+      "extras": {
+        "source": "survey"
+      }
+    }
+  ]
+}

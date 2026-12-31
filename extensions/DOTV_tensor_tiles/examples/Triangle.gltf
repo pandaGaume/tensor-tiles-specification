@@ -1,0 +1,89 @@
+{
+  "asset": {
+    "version": "2.0"
+  },
+  "extensionsUsed": [
+    "DOTV_tensor_tiles"
+  ],
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "mesh": 0,
+      "extensions": {
+        "DOTV_tensor_tiles": {
+          "bindingVersion": "0.1",
+          "links": [
+            {
+              "descriptor": "../../../examples/grid.json",
+              "id": "grid",
+              "revision": "1",
+              "fieldIds": [
+                1
+              ],
+              "address": {
+                "root": 0,
+                "levels": [
+                  0
+                ],
+                "indices": [
+                  "0",
+                  "0"
+                ]
+              },
+              "tile": "data:application/octet-stream;base64,CAESBxIBABoCAAAaHAgBEhgIAggCEAFKEAAAgD8AAABAAABAQAAAgEA="
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0
+          }
+        }
+      ]
+    }
+  ],
+  "buffers": [
+    {
+      "byteLength": 36,
+      "uri": "data:application/octet-stream;base64,AAAAAAAAAAAAAAAAAACAPwAAAAAAAAAAAAAAAAAAgD8AAAAA"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteLength": 36,
+      "target": 34962
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 3,
+      "type": "VEC3",
+      "min": [
+        0,
+        0,
+        0
+      ],
+      "max": [
+        1,
+        1,
+        0
+      ]
+    }
+  ]
+}
