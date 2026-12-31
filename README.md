@@ -49,6 +49,8 @@ The draft follows the modular structure of OGC standards. It is an independent p
 
 ## SpaceXR implementation
 
+[P4.1 physical quantities](integrations/quantia/README.md) uses Quantia for unit checks and conversions across the P4 datasets. Its sidecar keeps the application-specific tags outside the exchange format.
+
 SpaceXR uses [Cyan Protobuf](integrations/cyan-protobuf/README.md) for binary TT reads and writes, sharing the library already used for Vector Tiles. The [round-trip check](integrations/cyan-protobuf/check.mjs) runs independently of the optional glTF extension.
 
 ## Check the examples

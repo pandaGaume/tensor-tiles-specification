@@ -1,0 +1,8 @@
+{
+  "name": "tt-quantia-review",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=20.11.0"},
+  "dependencies": {"@spacexr/quantia": "0.3.0"},
+  "scripts": {"test": "node --test check.mjs"}
+}

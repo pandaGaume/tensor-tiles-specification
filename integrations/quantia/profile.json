@@ -1,0 +1,31 @@
+{
+  "version": "0.1",
+  "quantia": "0.3.0",
+  "units": {
+    "hours": {"token":"h", "tag":{"quantity":"Timespan","unit":"Hour"}},
+    "latitude": {"token":"degrees_north", "tag":{"quantity":"Angle","unit":"d"}},
+    "longitude": {"token":"degrees_east", "tag":{"quantity":"Angle","unit":"d"}},
+    "pressure": {"token":"hPa", "tag":{"quantity":"Pressure","unit":"hPa"}},
+    "temperature": {"token":"K", "tag":{"quantity":"Temperature","unit":"k"}},
+    "velocity": {"token":"m s-1", "tag":{"quantity":"Speed","unit":"mps"}},
+    "cosine": {"token":"1", "tag":{"quantity":"Dimensionless","unit":"ratio"}},
+    "index": {"token":"1", "tag":null},
+    "height": {"token":"m", "tag":{"quantity":"Length","unit":"m"}},
+    "spectralRadiance": {"token":"W m-2 sr-1 nm-1", "tag":null}
+  },
+  "cases": {
+    "marine-daily-currents": {
+      "axes":{"time":"hours","depthIndex":"index","latitude":"latitude","longitude":"longitude"},
+      "fields":{"uo":"velocity","vo":"velocity"},
+      "context":{"time":"daily mean","basis":{"uo":"east","vo":"north"},"depthIndex":"zero-based, positive down"}
+    },
+    "era5-hourly-temperature": {
+      "axes":{"time":"hours","pressure":"pressure","latitude":"latitude","longitude":"longitude"},
+      "fields":{"t":"temperature"},
+      "context":{"time":"instantaneous","pressure":"absolute"}
+    },
+    "earth-angle": {"axes":{"cosine":"cosine"},"fields":{"source_angle_index":"index"}},
+    "mars-angle": {"axes":{"cosine":"cosine"},"fields":{"source_angle_index":"index"}},
+    "radiance": {"axes":{"height":"height","muStar":"cosine","muView":"cosine"},"fields":{"spectral_radiance":"spectralRadiance"}}
+  }
+}
