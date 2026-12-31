@@ -130,3 +130,5 @@ The tokens `tt:regular-grid:1`, `tt:cube-equiangular:1` and `tt:cube-stratified:
 Check all sizes before allocating storage. A decoder can bound output while decompressing and reject impossible dimension products before multiplying them in a fixed-width integer. A cache key needs the revision as well as the address. Protocol Buffers permits equivalent encodings, so byte-for-byte comparison of entire messages is unsuitable as an interoperability test.
 
 The organization follows [OGC 08-131r3, The Specification Model](https://docs.ogc.org/pol/08-131r3.pdf). [OGC 17-083r4, Two Dimensional Tile Matrix Set and Tile Set Metadata](https://docs.ogc.org/doi/17-083r4) provides related terminology for 2D tiling. This draft defines its own N-dimensional address. An adapter would need to state the CRS, matrix dimensions, origin and axis ordering before claiming a mapping to an OGC tile matrix set.
+
+For an optional association between an external scene and a TT field, see [Annex C](../annexes/C-3d-tiles.md). The host reads scene documents and supplies neutral references. The association adds no core requirement and does not change J5.

@@ -1,0 +1,13 @@
+{
+  "bindingVersion": "0.1",
+  "links": [
+    {
+      "descriptor": "../ocean.json",
+      "id": "ocean",
+      "revision": "1",
+      "fieldIds": [
+        1
+      ]
+    }
+  ]
+}

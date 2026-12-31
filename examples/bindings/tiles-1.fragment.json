@@ -1,0 +1,20 @@
+{
+  "root": {
+    "extras": {
+      "source": "survey",
+      "https://github.com/pandaGaume/tensor-tiles-specification#binding-0.1": {
+        "bindingVersion": "0.1",
+        "links": [
+          {
+            "descriptor": "../ocean.json",
+            "id": "ocean",
+            "revision": "1",
+            "fieldIds": [
+              1
+            ]
+          }
+        ]
+      }
+    }
+  }
+}
