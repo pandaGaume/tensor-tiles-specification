@@ -1,0 +1,14 @@
+{
+  "status": "review sketch only",
+  "scheme": "tt:composite:1",
+  "axisOrder": ["time", "pressure", "y", "x"],
+  "groups": [1, 1, 0, 0],
+  "maxLevels": [3, 0],
+  "components": [
+    {"scheme": "tt:cube-equiangular:1", "axes": ["y", "x"]},
+    {"scheme": "tt:regular-grid:1", "axes": ["time", "pressure"]}
+  ],
+  "targetTileShape": [1, 37, 64, 64],
+  "probe": {"direction": [1,0,1], "hour": 12, "pressureHpa": 850,
+            "root": 0, "levels": [3,0], "indices": [12,0,0,4]}
+}

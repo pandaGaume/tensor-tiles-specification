@@ -8,6 +8,10 @@ A Tensor Tile carries one block of samples. A reader gets the grid and field def
 
 [Review the proposed model and delivery bindings](proposals/wd02/README.md). A producer can list the resolutions it publishes and describe how to read the same samples through native TT messages, Zarr v3 or TileDB. The [worked example](proposals/wd02/bindings.md#worked-crosswalk) follows one atmospheric query across all three. These are proposed mappings. WD01 remains the reference for existing consumers and DOTV_tensor_tiles 0.1.
 
+## P4 scientific review
+
+[SpaceXR, Copernicus Marine and ERA5](analysis/p4/README.md) exercise the draft against published layouts and coordinate conventions. The review includes four coordinate descriptors, source probes, evidence limits and a [composite scheme sketch](analysis/p4/composition.md). Numerical checks against production files remain open.
+
 ## Where Tensor Tiles fits
 
 The [OGC 2D Tile Matrix Set](https://www.ogc.org/standards/tms/) defines how to address map tiles at different scales. [3D Tiles 1.0 and 1.1](https://www.ogc.org/standards/3dtiles/) organize content such as buildings and point clouds into spatial hierarchies. [3D Tiles 2.0](https://github.com/CesiumGS/3d-tiles/tree/main/next/2.0) adds dense and sparse voxels and time-varying content.

@@ -1,0 +1,34 @@
+[
+  {
+    "body": "Earth",
+    "revision": "0a4ea4408cae",
+    "top": 84852,
+    "file": "earth-all.bin",
+    "bytes": 101961196,
+    "sha256": "56d39451583001c81236f868e7cd2716a55de1e3fcfd77e9675239a412083fe1",
+    "star": {
+      "from": -10,
+      "to": 78,
+      "unit": "deg",
+      "count": 45
+    },
+    "ridges": [],
+    "uri": "https://pub-d96348c50a354038a1df6f85e91e45c9.r2.dev/atmospheres/earth/datasets/earth/air-0a4ea4408cae/earth-all.bin"
+  },
+  {
+    "body": "Mars",
+    "revision": "6533a2677813",
+    "top": 130000,
+    "file": "mars-all.bin",
+    "bytes": 103435744,
+    "sha256": "0820cbe06fe33166fbbc2a844ee89e895896f05bf5bdeb28202bee2a06707154",
+    "star": {
+      "from": -10,
+      "to": 78,
+      "unit": "deg",
+      "count": 45
+    },
+    "ridges": [],
+    "uri": "https://pub-d96348c50a354038a1df6f85e91e45c9.r2.dev/atmospheres/mars/datasets/mars/air-6533a2677813/mars-all.bin"
+  }
+]
