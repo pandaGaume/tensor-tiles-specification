@@ -26,6 +26,10 @@ The [comparison with Zarr v3 and TileDB](analysis/array-stores.md) works through
 
 **Standards status (December 31, 2026).** Cesium [reported an OGC ratification vote in November](https://cesium.com/blog/2026/11/16/cesium-at-iitsec-2026/) and [announced optional 2.0 output in Cesium ion in December](https://cesium.com/blog/2026/12/04/cesium-releases-in-december-2026/). The [OGC catalog](https://www.ogc.org/standards/3dtiles/) lists 1.1 as the latest published edition. The comparison describes the 2.0 proposal. Support varies by client.
 
+## P6 interoperability review
+
+[CPU voxel compatibility](analysis/p6/README.md) checks layout, validity and ownership against the SpaceXR draft implementation. The probe reads a prepared grid without loading glTF or starting a renderer.
+
 ## Optional glTF extension
 
 A viewer can display the seabed even if the current forecast is unavailable. The application can supply a [field link](examples/bindings/ocean-link.json) separately or attach it to a 1.x tile or a 2.0 glTF node through `extras`. The host adapter reads scene metadata. The Tensor Tiles provider reads the numerical field. Neither the binary format nor the descriptor changes.
