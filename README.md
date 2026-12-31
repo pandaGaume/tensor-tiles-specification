@@ -27,7 +27,7 @@ For example, a viewer can keep the same coastal scene in memory as the sun moves
 
 A viewer can display the seabed even if the current forecast is unavailable. The application can supply a [field link](examples/bindings/ocean-link.json) separately or attach it to a 1.x tile or a 2.0 glTF node through `extras`. The host adapter reads scene metadata. The Tensor Tiles provider reads the numerical field. Neither the binary format nor the descriptor changes.
 
-[Annex C](annexes/C-3d-tiles.md) describes the runtime interface, a worked depth query and an optional glTF extension proposal. The proposed extension is experimental and unregistered.
+[Annex C](annexes/C-3d-tiles.md) describes the runtime interface, a worked depth query and an optional glTF extension proposal. The experimental extension `DOTV_tensor_tiles` uses DotVision's [registered glTF vendor prefix](https://github.com/KhronosGroup/glTF/blob/main/extensions/Prefixes.md).
 
 ## Read the draft
 

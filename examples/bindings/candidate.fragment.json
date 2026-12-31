@@ -1,7 +1,7 @@
 {
   "extensionsUsed": [
     "3DTILES_tileset",
-    "DOTVISION_tensor_tiles"
+    "DOTV_tensor_tiles"
   ],
   "extensionsRequired": [
     "3DTILES_tileset"
@@ -12,7 +12,7 @@
         "3DTILES_tileset": {
           "geometricError": 0
         },
-        "DOTVISION_tensor_tiles": {
+        "DOTV_tensor_tiles": {
           "bindingVersion": "0.1",
           "links": [
             {

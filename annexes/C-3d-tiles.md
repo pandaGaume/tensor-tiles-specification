@@ -100,13 +100,13 @@ A native voxel field can serve as a visual fallback when its spatial support, un
 
 ## C.5 Candidate glTF extension
 
-**Prototype only.** `DOTVISION_tensor_tiles` is a local working name. No prefix registration, vendor approval, OGC adoption or runtime support is claimed. Use C.1 application associations or extras for ordinary exchange.
+**Prototype only.** `DOTV_tensor_tiles` uses the `DOTV` prefix that [Khronos lists for DotVision](https://github.com/KhronosGroup/glTF/blob/main/extensions/Prefixes.md) ([request #2192](https://github.com/KhronosGroup/glTF/issues/2192)). The registration covers the vendor prefix. The extension itself remains a proposal. Use C.1 application associations or extras for ordinary exchange.
 
 The candidate attaches the C.2 payload to the glTF node representing a tile. The host reads it through its glTF extension mechanism. Declare the candidate once in the document's `extensionsUsed` and omit it from `extensionsRequired`. Preserve all existing declarations, including the required `3DTILES_tileset` extension. Only use this optional form when the scene still works after removing the candidate. A TT-only payload cannot replace a required mesh, glTF external asset, 1.x content URI or voxel resource.
 
 The [prototype fragment](../examples/bindings/candidate.fragment.json) shows the placement. It is an excerpt, not a complete glTF asset. No 1.x extension registration is implied. A future required form would need its own negotiation rules and compatibility tests.
 
-Before proposing registration, confirm the vendor prefix with Khronos, align the payload schema with the target glTF extension schema conventions, and demonstrate independent readers using the same fixtures. Compare the supported and unsupported paths on complete assets. Record which loader versions expose node metadata before activation.
+Before publishing the extension, align the payload schema with the target glTF extension schema conventions and demonstrate independent readers using the same fixtures. Compare the supported and unsupported paths on complete assets. Record which loader versions expose node metadata before activation.
 
 ## C.6 Interoperability checks
 

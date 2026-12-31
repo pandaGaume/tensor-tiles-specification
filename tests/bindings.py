@@ -12,7 +12,7 @@ except ImportError:
 
 ROOT = Path(__file__).resolve().parents[1]
 KEY = "https://github.com/pandaGaume/tensor-tiles-specification#binding-0.1"
-EXT = "DOTVISION_tensor_tiles"
+EXT = "DOTV_tensor_tiles"
 
 
 def read(path):
