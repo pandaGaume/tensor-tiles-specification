@@ -44,6 +44,10 @@ A viewer can display the seabed even if the current forecast is unavailable. The
 
 The draft follows the modular structure of OGC standards. It is an independent proposal. OGC has neither reviewed nor adopted it.
 
+## SpaceXR implementation
+
+SpaceXR uses [Cyan Protobuf](integrations/cyan-protobuf/README.md) for binary TT reads and writes, sharing the library already used for Vector Tiles. The [round-trip check](integrations/cyan-protobuf/check.mjs) runs independently of the optional glTF extension.
+
 ## Check the examples
 
 Run `python3 tests/check.py` from the repository root with Python 3.9 or later. The script uses the standard library. It checks selected cases from Annex A. A full conformance assessment also requires the remaining tests.
