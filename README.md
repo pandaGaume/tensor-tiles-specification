@@ -34,6 +34,10 @@ The [comparison with Zarr v3 and TileDB](analysis/array-stores.md) works through
 
 [Selecting a forecast](analysis/p7/README.md) shows when two revisions can appear together and how to handle a late response after switching back.
 
+## P8 interoperability review
+
+[Who releases a tile after cancellation?](analysis/p8/README.md) traces duplicate and late results through Babylon and the runtime, including the case where a solver still needs the data.
+
 ## Optional glTF extension
 
 A viewer can display the seabed even if the current forecast is unavailable. The application can supply a [field link](examples/bindings/ocean-link.json) separately or attach it to a 1.x tile or a 2.0 glTF node through `extras`. The host adapter reads scene metadata. The Tensor Tiles provider reads the numerical field. Neither the binary format nor the descriptor changes.
